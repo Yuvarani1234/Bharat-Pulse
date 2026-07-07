@@ -1,0 +1,25 @@
+BHARAT-PULSE
+│
+├── README.md
+├── LICENSE
+├── assets
+│   ├── logo.png
+│   ├── screenshots
+│   ├── architecture.png
+│   └── demo.gif
+│
+├── docs
+│   ├── Presentation.pdf
+│   ├── Project_Overview.pdf
+│
+├── flutter_app
+│   ├── lib
+│   ├── android
+│   ├── ios
+│   └── pubspec.yaml
+│
+├── cloud_functions
+│
+├── firebase.json
+│
+└── firestore.rules
